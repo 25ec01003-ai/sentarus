@@ -1,0 +1,259 @@
+
+****************************************************************************
+***                       Sentaurus Workbench spp                        ***
+***                          Version V-2023.12                           ***
+***                      (2.8515123, x86_64, Linux)                      ***
+***                                                                      ***
+***                Copyright (c) 1994-2023 Synopsys, Inc.                ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+spp is running on host 'cdsl22.cdsl.iitbbs.ac.in' by user 'cdsllab'
+Binary: '/cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/bin/spp'
+Command line options: '-verbose -i -e idvg -no_status_change /home/cdsllab/Desktop/25EC01010/MOSFET'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/cad/synopsys/sentaurus/V-2023.12
+	STRELEASE=current
+	STROOT_LIB=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib
+	STDB=/home/cdsllab/Desktop/25EC01010
+	DATEX=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib/datexcodes.txt
+	DISPLAY=:2
+
+Preprocessing project '/home/cdsllab/Desktop/25EC01010/MOSFET'
+Application mode : traditional
+spp will run in Global-per-node mode
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/Desktop/25EC01010/MOSFET/gtree.dat'
+Loading project variables '/home/cdsllab/Desktop/25EC01010/MOSFET/gvars.dat'
+--Get files to preprocess...
+  -->/home/cdsllab/Desktop/25EC01010/MOSFET/MOSFET_dvs.cmd
+  -->/home/cdsllab/Desktop/25EC01010/MOSFET/Equilibrium_des.cmd
+  -->/home/cdsllab/Desktop/25EC01010/MOSFET/sdevice.par
+  -->/home/cdsllab/Desktop/25EC01010/MOSFET/idvg_des.cmd
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/Desktop/25EC01010/MOSFET/MOSFET_dvs.cmd
+Reading file /home/cdsllab/Desktop/25EC01010/MOSFET/Equilibrium_des.cmd
+Reading file /home/cdsllab/Desktop/25EC01010/MOSFET/sdevice.par
+Reading file /home/cdsllab/Desktop/25EC01010/MOSFET/idvg_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/idvg_des.cmd for node 10
+'@tdr@' creates dependences with the node(s) '1'
+  -Parameter substitution: '@tdr@' has been replaced by 'n1_msh.tdr'
+
+  -Parameter substitution: '@tdrdat@' has been replaced by 'n10_des.tdr'
+
+  -Parameter substitution: '@plot@' has been replaced by 'n10_des.plt'
+
+  -Parameter substitution: '@log@' has been replaced by 'n10_des.log'
+
+  -Parameter substitution: '@parameter@' has been replaced by 'pp10_des.par'
+
+  -Expression evaluation: '@<1*1e5/abs(3)>@' has been replaced by '33333.3333333'
+
+  -Expression evaluation: '@<1*1e-14>@' has been replaced by '1e-14'
+
+  -Expression evaluation: '@<1*0.01>@' has been replaced by '0.01'
+
+  -Parameter substitution: '@node@' has been replaced by '10'
+
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/sdevice.par for node 10
+pre scanning file ./Nitride.par
+pre scanning file ./PolySilicon.par
+pre scanning file ./SiO2.par
+pre scanning file ./Silicide.par
+pre scanning file ./Silicon.par
++++Preprocessed file written to /home/cdsllab/Desktop/25EC01010/MOSFET/pp10_des.par
+  -Parameter substitution: '@commands@' has been replaced by 'pp10_des.cmd'
+
+cmd_line:pp10_des.cmd
+  -Parameter substitution: '@stdout@' has been replaced by 'n10_des.out'
+
+  -Parameter substitution: '@node@' has been replaced by '10'
+
+post_tcl_cmd: extract_vars "$nodedir" n10_des.out 10 
+The node '10' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/idvg_des.cmd for node 11
+'@tdr@' creates dependences with the node(s) '1'
+  -Parameter substitution: '@tdr@' has been replaced by 'n1_msh.tdr'
+
+  -Parameter substitution: '@tdrdat@' has been replaced by 'n11_des.tdr'
+
+  -Parameter substitution: '@plot@' has been replaced by 'n11_des.plt'
+
+  -Parameter substitution: '@log@' has been replaced by 'n11_des.log'
+
+  -Parameter substitution: '@parameter@' has been replaced by 'pp11_des.par'
+
+  -Expression evaluation: '@<1*1e5/abs(3)>@' has been replaced by '33333.3333333'
+
+  -Expression evaluation: '@<1*1e-14>@' has been replaced by '1e-14'
+
+  -Expression evaluation: '@<1*0.01>@' has been replaced by '0.01'
+
+  -Parameter substitution: '@node@' has been replaced by '11'
+
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/sdevice.par for node 11
++++Preprocessed file written to /home/cdsllab/Desktop/25EC01010/MOSFET/pp11_des.par
+  -Parameter substitution: '@commands@' has been replaced by 'pp11_des.cmd'
+
+cmd_line:pp11_des.cmd
+  -Parameter substitution: '@stdout@' has been replaced by 'n11_des.out'
+
+  -Parameter substitution: '@node@' has been replaced by '11'
+
+post_tcl_cmd: extract_vars "$nodedir" n11_des.out 11 
+The node '11' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/idvg_des.cmd for node 12
+'@tdr@' creates dependences with the node(s) '1'
+  -Parameter substitution: '@tdr@' has been replaced by 'n1_msh.tdr'
+
+  -Parameter substitution: '@tdrdat@' has been replaced by 'n12_des.tdr'
+
+  -Parameter substitution: '@plot@' has been replaced by 'n12_des.plt'
+
+  -Parameter substitution: '@log@' has been replaced by 'n12_des.log'
+
+  -Parameter substitution: '@parameter@' has been replaced by 'pp12_des.par'
+
+  -Expression evaluation: '@<1*1e5/abs(3)>@' has been replaced by '33333.3333333'
+
+  -Expression evaluation: '@<1*1e-14>@' has been replaced by '1e-14'
+
+  -Expression evaluation: '@<1*0.01>@' has been replaced by '0.01'
+
+  -Parameter substitution: '@node@' has been replaced by '12'
+
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/sdevice.par for node 12
++++Preprocessed file written to /home/cdsllab/Desktop/25EC01010/MOSFET/pp12_des.par
+  -Parameter substitution: '@commands@' has been replaced by 'pp12_des.cmd'
+
+cmd_line:pp12_des.cmd
+  -Parameter substitution: '@stdout@' has been replaced by 'n12_des.out'
+
+  -Parameter substitution: '@node@' has been replaced by '12'
+
+post_tcl_cmd: extract_vars "$nodedir" n12_des.out 12 
+The node '12' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/idvg_des.cmd for node 13
+'@tdr@' creates dependences with the node(s) '1'
+  -Parameter substitution: '@tdr@' has been replaced by 'n1_msh.tdr'
+
+  -Parameter substitution: '@tdrdat@' has been replaced by 'n13_des.tdr'
+
+  -Parameter substitution: '@plot@' has been replaced by 'n13_des.plt'
+
+  -Parameter substitution: '@log@' has been replaced by 'n13_des.log'
+
+  -Parameter substitution: '@parameter@' has been replaced by 'pp13_des.par'
+
+  -Expression evaluation: '@<1*1e5/abs(3)>@' has been replaced by '33333.3333333'
+
+  -Expression evaluation: '@<1*1e-14>@' has been replaced by '1e-14'
+
+  -Expression evaluation: '@<1*0.01>@' has been replaced by '0.01'
+
+  -Parameter substitution: '@node@' has been replaced by '13'
+
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/sdevice.par for node 13
++++Preprocessed file written to /home/cdsllab/Desktop/25EC01010/MOSFET/pp13_des.par
+  -Parameter substitution: '@commands@' has been replaced by 'pp13_des.cmd'
+
+cmd_line:pp13_des.cmd
+  -Parameter substitution: '@stdout@' has been replaced by 'n13_des.out'
+
+  -Parameter substitution: '@node@' has been replaced by '13'
+
+post_tcl_cmd: extract_vars "$nodedir" n13_des.out 13 
+The node '13' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/idvg_des.cmd for node 14
+'@tdr@' creates dependences with the node(s) '1'
+  -Parameter substitution: '@tdr@' has been replaced by 'n1_msh.tdr'
+
+  -Parameter substitution: '@tdrdat@' has been replaced by 'n14_des.tdr'
+
+  -Parameter substitution: '@plot@' has been replaced by 'n14_des.plt'
+
+  -Parameter substitution: '@log@' has been replaced by 'n14_des.log'
+
+  -Parameter substitution: '@parameter@' has been replaced by 'pp14_des.par'
+
+  -Expression evaluation: '@<1*1e5/abs(3)>@' has been replaced by '33333.3333333'
+
+  -Expression evaluation: '@<1*1e-14>@' has been replaced by '1e-14'
+
+  -Expression evaluation: '@<1*0.01>@' has been replaced by '0.01'
+
+  -Parameter substitution: '@node@' has been replaced by '14'
+
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/sdevice.par for node 14
++++Preprocessed file written to /home/cdsllab/Desktop/25EC01010/MOSFET/pp14_des.par
+  -Parameter substitution: '@commands@' has been replaced by 'pp14_des.cmd'
+
+cmd_line:pp14_des.cmd
+  -Parameter substitution: '@stdout@' has been replaced by 'n14_des.out'
+
+  -Parameter substitution: '@node@' has been replaced by '14'
+
+post_tcl_cmd: extract_vars "$nodedir" n14_des.out 14 
+The node '14' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/idvg_des.cmd for node 15
+'@tdr@' creates dependences with the node(s) '1'
+  -Parameter substitution: '@tdr@' has been replaced by 'n1_msh.tdr'
+
+  -Parameter substitution: '@tdrdat@' has been replaced by 'n15_des.tdr'
+
+  -Parameter substitution: '@plot@' has been replaced by 'n15_des.plt'
+
+  -Parameter substitution: '@log@' has been replaced by 'n15_des.log'
+
+  -Parameter substitution: '@parameter@' has been replaced by 'pp15_des.par'
+
+  -Expression evaluation: '@<1*1e5/abs(3)>@' has been replaced by '33333.3333333'
+
+  -Expression evaluation: '@<1*1e-14>@' has been replaced by '1e-14'
+
+  -Expression evaluation: '@<1*0.01>@' has been replaced by '0.01'
+
+  -Parameter substitution: '@node@' has been replaced by '15'
+
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25EC01010/MOSFET/sdevice.par for node 15
++++Preprocessed file written to /home/cdsllab/Desktop/25EC01010/MOSFET/pp15_des.par
+  -Parameter substitution: '@commands@' has been replaced by 'pp15_des.cmd'
+
+cmd_line:pp15_des.cmd
+  -Parameter substitution: '@stdout@' has been replaced by 'n15_des.out'
+
+  -Parameter substitution: '@node@' has been replaced by '15'
+
+post_tcl_cmd: extract_vars "$nodedir" n15_des.out 15 
+The node '15' has dependencies to the node(s) '1'
+Writing 'gexec.cmd'
+PREPROCESSING FINISHED, Mon Aug 31 16:26:10 2026
+STATUS: Ok
+Processing time = 0 s
+

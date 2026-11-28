@@ -1,0 +1,101 @@
+###########################################
+# Sentaurus Visual V-2023.12.
+# Tcl log file.
+#------------------------------------------
+# Date: Sep 07, 2026. 15:06:25.
+# Version: 35.2.8515123 (2.8515123)
+# Mode: Interactive (GUI).
+# Hostname: cdsl22.cdsl.iitbbs.ac.in.
+# Machine: Linux, x86_64, x86_64.
+# Kernel: 5.14.0-503.11.1.el9_5.x86_64.
+###########################################
+
+load_file /home/cdsllab/Desktop/25EC01010/MOSFET/n1_msh.tdr -fod
+create_plot -dataset n1_msh
+select_plots {Plot_n1_msh}
+#-> Plot_n1_msh
+#-> Plot_n1_msh
+#-> n1_msh
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 1.1
+zoom_plot -plot Plot_n1_msh -window {-0.0220296 0.0639389 0.0379757 0.183949}
+zoom_plot -plot Plot_n1_msh -window {-0.0104252 0.0998914 0.0162438 0.148503}
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 1.1
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -window {-0.0016408 0.107776 -0.00122716 0.107776}
+#!-> Error: zoom_plot: Possible division by zero. Please check zoom window.
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.751315
+zoom_plot -plot Plot_n1_msh -factor 0.826446
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.751315
+zoom_plot -plot Plot_n1_msh -factor 0.751315
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.620921
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.826446
+zoom_plot -plot Plot_n1_msh -factor 0.751315
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.826446
+zoom_plot -plot Plot_n1_msh -factor 0.683013
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.826446
+zoom_plot -plot Plot_n1_msh -factor 1.1
+zoom_plot -plot Plot_n1_msh -factor 1.1
+zoom_plot -plot Plot_n1_msh -factor 1.21
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.620921
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.826446
+zoom_plot -plot Plot_n1_msh -factor 0.683013
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.826446
+zoom_plot -plot Plot_n1_msh -factor 0.826446
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -factor 0.909091
+zoom_plot -plot Plot_n1_msh -window {-0.0122915 0.0873134 0.0129314 0.153962}
+zoom_plot -plot Plot_n1_msh -reset
+load_file /home/cdsllab/Desktop/25EC01010/MOSFET/n1_msh.tdr -fod
+create_plot -dataset n1_msh_2
+select_plots {Plot_n1_msh_2}
+#-> Plot_n1_msh_2
+#-> Plot_n1_msh_2
+#-> n1_msh_2
+set_plot_prop -plot {Plot_n1_msh_2} -hide
+select_plots {Plot_n1_msh}
+#-> Plot_n1_msh
+#-> 0
+set_region_prop {R.GateOx} -plot Plot_n1_msh -geom n1_msh -off
+#-> 0
+set_region_prop {R.GateOx} -plot Plot_n1_msh -geom n1_msh -on
+#-> 0
+set_region_prop {R.GateOx} -plot Plot_n1_msh -geom n1_msh -off
+#-> 0
+set_region_prop {R.GateOx} -plot Plot_n1_msh -geom n1_msh -on
+#-> 0
+set_region_prop {R.GateOx} -plot Plot_n1_msh -geom n1_msh -off
+#-> 0
+set_region_prop {R.GateOx} -plot Plot_n1_msh -geom n1_msh -on
+#-> 0
+load_file /home/cdsllab/New_MOS/n1_msh.tdr -fod
+create_plot -dataset n1_msh_3
+select_plots {Plot_n1_msh_3}
+#-> Plot_n1_msh_3
+#-> Plot_n1_msh_3
+#-> n1_msh_3
+zoom_plot -plot Plot_n1_msh_3 -window {-0.0141992 0.0844402 0.0557462 0.219213}
+zoom_plot -plot Plot_n1_msh_3 -window {-0.00980184 0.102946 0.0123251 0.153838}
+exit 0
+ 
